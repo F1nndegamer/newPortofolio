@@ -43,7 +43,8 @@ export const AboutImage = styled.div`
   height: 400px;
   border-radius: 12px;
   overflow: hidden;
-  box-shadow: 3px 3px 20px rgba(80, 78, 78, 0.5);
+  border: 4px solid #ff69b4;
+  box-shadow: 0 0 0 4px rgba(255, 140, 0, 0.55), 0 0 0 8px rgba(255, 230, 0, 0.45), 0 0 0 12px rgba(0, 200, 83, 0.4), 0 0 0 16px rgba(0, 176, 255, 0.35), 0 0 0 20px rgba(184, 0, 255, 0.3), 3px 3px 36px rgba(255, 105, 180, 0.6);
   
   @media ${(props) => props.theme.breakpoints.sm} {
     max-width: 400px;

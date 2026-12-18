@@ -30,8 +30,11 @@ export const SectionTitle = styled.h2`
   line-height: ${(props) => props.main ? '72px' : '56px'};
   width: max-content;
   max-width: 100%;
-  background: #FFFFFF;
+  background: linear-gradient(90deg, #ff5fa2, #ff9a3c, #ffe94d, #5dff9a, #4dd2ff, #9b7bff, #ff5fa2);
+  background-size: 300% 100%;
+  animation: pride-title 8s linear infinite;
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
   margin-bottom: 16px;
   padding: ${(props) => props.main ? '58px 0 16px' : '0'};
@@ -84,9 +87,7 @@ export const SectionDivider = styled.div`
   height: 6px;
   border-radius: 10px;
   background-color: #fff;
-  background: ${(props) => props.colorAlt ? 
-    'linear-gradient(270deg, #F46737 0%, #945DD6 100%)' :
-    'linear-gradient(270deg, #13ADC7 0%, #945DD6 100%)'};
+  background: linear-gradient(270deg, #ff0018 0%, #ff8c00 20%, #ffe600 40%, #00c853 60%, #00b0ff 80%, #b800ff 100%);
 
     margin: ${(props) => props.divider ? "4rem 0" : "" };
 
@@ -139,8 +140,8 @@ export const SecondaryBtn = styled.button`
 
   &:hover {
     color: #0f1624;
-    background: #fff;
-    border: 1px solid #fff;
+    background: linear-gradient(90deg, #ff5fa2, #ff9a3c, #ffe94d, #5dff9a, #4dd2ff, #9b7bff);
+    border: 1px solid #ff5fa2;
   }
 
   &:active {
@@ -179,7 +180,7 @@ export const ButtonBack = styled.div`
   justify-content: center;
   margin: ${({ alt, form }) => (alt || form) ? '0' : '0 0 80px'};
   color: #fff;
-  background: ${({ alt }) => alt ? 'linear-gradient(270deg, #ff622e 0%, #B133FF 100%)' : 'linear-gradient(270deg, #00DBD8 0%, #B133FF 100%)'};
+  background: linear-gradient(270deg, #ff0018 0%, #ff8c00 20%, #ffe600 40%, #00c853 60%, #00b0ff 80%, #b800ff 100%);
   cursor: pointer;
   transition: 0.5s ease;
   position: relative;
@@ -211,7 +212,7 @@ export const ButtonFront = styled.button`
   left: 0;
   width: 100%;
   height: 100%;
-  background: ${({ alt }) => alt ? 'linear-gradient(270deg, #F46737 0%, #945DD6 100%)' : 'linear-gradient(270deg, #13ADC7 0%, #945DD6 100%)'};
+  background: linear-gradient(270deg, #ff0018 0%, #ff8c00 20%, #ffe600 40%, #00c853 60%, #00b0ff 80%, #b800ff 100%);
   opacity: ${({ disabled }) => disabled ? '.5' : '1'};
   transition: .4s ease;
   font-size: ${({ alt }) => alt ? '20px' : '24px'};
@@ -233,7 +234,7 @@ export const ButtonFront = styled.button`
   }
 
   &:disabled{
-    background: linear-gradient(270deg, #00DBD8 0%, #B133FF 100%);
+    background: linear-gradient(270deg, #ff5fa2 0%, #9b7bff 100%);
     opacity: 0.5;
     box-shadow: inset 0px 2px 1px rgba(46, 49, 55, 0.15), inset 0px 0px 4px rgba(20, 20, 55, 0.3);
   }
@@ -255,7 +256,7 @@ export const LinkContainer = styled.div`
   padding: 8px;
 
   &:hover {
-    background-color: #212d45;
+    background-color: #ff69b4;
     transform: scale(1.2);
     cursor: pointer;
   }

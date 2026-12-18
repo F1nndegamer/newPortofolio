@@ -19,9 +19,14 @@ export const SkillsContainer = styled.div`
 `;
 
 export const SkillCategory = styled.div`
-  background: #212D45;
+  background: linear-gradient(160deg, rgba(255, 0, 120, 0.22), rgba(255, 140, 0, 0.14), rgba(255, 230, 0, 0.12), rgba(0, 200, 83, 0.16), rgba(0, 176, 255, 0.18), rgba(184, 0, 255, 0.22));
+  border: 2px solid transparent;
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  background-image: linear-gradient(#261238, #261238), linear-gradient(135deg, #ff0018, #ff8c00, #ffe600, #00c853, #00b0ff, #b800ff);
   border-radius: 12px;
   padding: 32px;
+  box-shadow: 0 8px 28px rgba(184, 0, 255, 0.25);
   
   @media ${(props) => props.theme.breakpoints.md} {
     padding: 24px;
@@ -37,8 +42,9 @@ export const SkillCategoryTitle = styled.h3`
   font-size: 32px;
   line-height: 40px;
   margin-bottom: 16px;
-  background: #ffffff;
+  background: linear-gradient(90deg, #ff8fd0, #ffc56e, #fff27a, #7dffb0, #7fe3ff, #c0a8ff);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
   
   @media ${(props) => props.theme.breakpoints.md} {

@@ -11,7 +11,7 @@ const Home = () => {
   return (
     <>
       <Head>
-        <title>Awen's Portfolio</title>
+        <title>Awen's Portfolio 🏳️‍🌈</title>
         <meta
           name="description"
           content="Portfolio of Awen, I'm mostly a Unity game developer creating games using Unity"

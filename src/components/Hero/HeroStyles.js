@@ -22,9 +22,12 @@ export const QuoteBanner = styled.div`
   margin-top: 24px;
   padding: 28px 28px 26px;
   border-radius: 20px;
-  background: rgba(11, 18, 32, 0.72);
-  border: 1px solid rgba(125, 211, 252, 0.22);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+  background: rgba(26, 11, 46, 0.78);
+  border: 2px solid transparent;
+  background-image: linear-gradient(rgba(26, 11, 46, 0.85), rgba(26, 11, 46, 0.85)), linear-gradient(90deg, #ff0018, #ff8c00, #ffe600, #00c853, #00b0ff, #3d5afe, #b800ff);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  box-shadow: 0 12px 34px rgba(255, 105, 180, 0.3);
   backdrop-filter: blur(10px);
 
   @media ${(props) => props.theme.breakpoints.sm} {
@@ -38,7 +41,7 @@ export const QuoteLabel = styled.p`
   font-weight: 800;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(125, 211, 252, 0.9);
+  color: #ff8fd0;
 `;
 
 export const QuoteText = styled.p`

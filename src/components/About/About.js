@@ -38,8 +38,8 @@ const About = () => (
           others!
         </SectionText>
         <SectionText>
-          I'm non-binary, specifically aporagender/Maverique (third gender), and
-          I use they/them pronouns.
+          I'm proudly queer and non-binary, specifically aporagender/Maverique
+          (third gender), and I use they/them pronouns. 🏳️‍🌈💜
         </SectionText>
         <SectionText>
           Musically, I recently got a piano and have playing a bit. I’ve been

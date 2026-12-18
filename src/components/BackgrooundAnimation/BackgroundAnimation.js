@@ -24,7 +24,7 @@ const BackgroundAnimation = () => (
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >
-      <g opacity="0.15">
+      <g opacity="0.3">
         <path
           fillRule="evenodd"
           clipRule="evenodd"
@@ -249,8 +249,8 @@ const BackgroundAnimation = () => (
           gradientUnits="userSpaceOnUse"
           gradientTransform="translate(301 301) rotate(90) scale(300)"
         >
-          <stop offset="0.333333" stopColor="#FBFBFB" />
-          <stop offset="1" stopColor="white" stopOpacity="0" />
+          <stop offset="0.333333" stopColor="#ff5fa2" />
+          <stop offset="1" stopColor="#ff5fa2" stopOpacity="0" />
         </radialGradient>
         <radialGradient
           id="paint1_radial"
@@ -260,8 +260,8 @@ const BackgroundAnimation = () => (
           gradientUnits="userSpaceOnUse"
           gradientTransform="translate(301 301) rotate(90) scale(300)"
         >
-          <stop offset="0.333333" stopColor="#FBFBFB" />
-          <stop offset="1" stopColor="white" stopOpacity="0" />
+          <stop offset="0.333333" stopColor="#ffe94d" />
+          <stop offset="1" stopColor="#ffe94d" stopOpacity="0" />
         </radialGradient>
         <radialGradient
           id="paint2_radial"
@@ -271,8 +271,8 @@ const BackgroundAnimation = () => (
           gradientUnits="userSpaceOnUse"
           gradientTransform="translate(301 301) rotate(90) scale(300)"
         >
-          <stop offset="0.333333" stopColor="#FBFBFB" />
-          <stop offset="1" stopColor="white" stopOpacity="0" />
+          <stop offset="0.333333" stopColor="#5dff9a" />
+          <stop offset="1" stopColor="#5dff9a" stopOpacity="0" />
         </radialGradient>
         <linearGradient
           id="paint3_linear"

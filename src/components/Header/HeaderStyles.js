@@ -18,6 +18,11 @@ export const Container = styled.div`
 `;
 export const Span = styled.span`
   font-size: 2rem;
+  background: linear-gradient(90deg, #ff5fa2, #ff9a3c, #ffe94d, #5dff9a, #4dd2ff, #9b7bff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
 `;
 export const Div1 = styled.div`
   grid-area: 1 / 1 / 2 / 2;
@@ -73,7 +78,7 @@ export const NavLink = styled.a`
   color: rgba(255, 255, 255, 0.75);
   transition: 0.4s ease;
   &:hover {
-    color: #fff;
+    color: #ff8fd0;
     opacity: 1;
     cursor: pointer;
   }
@@ -109,7 +114,7 @@ export const SocialIcons = styled.a`
   border-radius: 50px;
   padding: 8px;
   &:hover {
-    background-color: #212d45;
+    background-color: #ff69b4;
     transform: scale(1.2);
     cursor: pointer;
   }

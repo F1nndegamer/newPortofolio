@@ -28,16 +28,19 @@ export const GridContainer = styled.section`
 `;
 export const BlogCard = styled.div`
   border-radius: 10px;
-  box-shadow: 3px 3px 20px rgba(13, 20, 115, 0.5);
+  box-shadow: 3px 3px 26px rgba(255, 105, 180, 0.45);
   text-align: center;
   width: 100%;
   max-width: 400px;
   min-width: 0;
   position: relative;
   box-sizing: border-box;
-  border: 1px solid #ef6e1d;
+  border: 3px solid transparent;
+  background:
+    linear-gradient(#1c0f30, #1c0f30) padding-box,
+    linear-gradient(135deg, #ff0018, #ff8c00, #ffe600, #00c853, #00b0ff, #3d5afe, #b800ff) border-box;
   ${props => props.currentProject && `
-    border: 1px solid #d0bb57;
+    border: 3px solid transparent;
   `}
 `;
 
@@ -46,7 +49,7 @@ export const CurrentProjectBadge = styled.div`
   top: -10px;
   left: 50%;
   transform: translateX(-50%);
-  background: linear-gradient(45deg, #d0bb57, #f4d03f);
+  background: linear-gradient(90deg, #ff5fa2, #ff9a3c, #ffe94d, #5dff9a, #4dd2ff, #9b7bff);
   color: #000000;
   padding: 4px 12px;
   border-radius: 12px;
@@ -67,7 +70,7 @@ export const TitleContent = styled.div`
 export const HeaderThree = styled.h3`
   font-weight: 500;
   letter-spacing: 2px;
-  color: #9cc9e3;
+  color: #ff9ad5;
   padding: 0.5rem 0;
   font-size: ${(props) => (props.title ? "3rem" : "2rem")};
 `;
@@ -77,7 +80,7 @@ export const Hr = styled.hr`
   height: 3px;
   margin: 20px auto;
   border: 0;
-  background: #d0bb57;
+  background: linear-gradient(90deg, #ff0018, #ff8c00, #ffe600, #00c853, #00b0ff, #3d5afe, #b800ff);
 `;
 
 export const Intro = styled.div`
@@ -93,7 +96,7 @@ export const Intro = styled.div`
 export const CardInfo = styled.p`
   width: 100%;
   padding: 0 50px;
-  color: #e4e6e7;
+  color: #f3e8ff;
   line-height: 24px;
   text-align: center;
   @media ${(props) => props.theme.breakpoints.sm} {
@@ -110,14 +113,15 @@ export const UtilityList = styled.ul`
 `;
 
 export const ExternalLinks = styled.a`
-  color: #d3d4f0dd;
+  color: #ffffff;
   font-size: 1.6rem;
   padding: 1rem 1.5rem;
-  background: #692c12;
+  background: linear-gradient(90deg, #b800ff, #3d5afe, #00b0ff);
   border-radius: 15px;
   transition: 0.5s;
   &:hover {
-    background: #ed6e14;
+    background: linear-gradient(90deg, #ff0018, #ff8c00, #ffe600, #00c853, #00b0ff, #b800ff);
+    transform: scale(1.06);
   }
 `;
 
@@ -140,7 +144,7 @@ export const ViewMoreWrapper = styled.div`
 export const ViewMoreButton = styled.button`
   border: 0;
   background: transparent;
-  color: #FFFF;
+  color: #ff8fd0;
   font-size: 1.45rem;
   font-weight: 500;
   padding: 0.35rem 0.5rem;
@@ -154,7 +158,7 @@ export const ViewMoreButton = styled.button`
  
   
   &:hover {
-    color: #ffffff;
+    color: #ffe94d;
     transform: translateY(-1px);
   }
 

@@ -41,7 +41,7 @@ const Footer = () => {
       </LinkList>
       <SocialIconsContainer>
         <CompanyContainer>
-          <Slogan>Making games, both educational and fun</Slogan>
+          <Slogan>Making games, both educational and extremely gay 🏳️‍🌈</Slogan>
         </CompanyContainer>
         <SocialContainer>
           <SocialIcons href="https://github.com/F1nndegamer">

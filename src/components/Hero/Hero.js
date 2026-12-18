@@ -135,13 +135,13 @@ const Hero = () => {
     <Section row nopadding>
       <LeftSection>
         <SectionTitle main center>
-          Hi, I’m Awen! <br />
-          Welcome to my Portfolio
+          Hi, I’m Awen! 🏳️‍🌈 <br />
+          Welcome to my very gay portfolio
         </SectionTitle>
         <SectionText>
-          I'm a unity game developer who loves making games and working with
-          code. This is where I share the stuff I’ve built. Projects,
-          experiments, and more!.
+          I'm a queer, non-binary Unity game developer who loves making games and
+          working with code. This is where I share the stuff I’ve built. Projects,
+          experiments, and more! Stay gay, stay curious. 💖
         </SectionText>
         <QuoteBanner>
           <QuoteLabel>Quote of the fortnight</QuoteLabel>
