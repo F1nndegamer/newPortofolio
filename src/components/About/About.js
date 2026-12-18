@@ -1,5 +1,4 @@
 import React from "react";
-import Image from "next/image";
 import {
   Section,
   SectionDivider,
@@ -49,12 +48,11 @@ const About = () => (
       </AboutText>
       <ImageContainer>
         <AboutImage>
-          <Image
+          <img
             src="/Boulder.jpg"
             alt="About me"
-            layout="fill"
-            objectFit="cover"
             loading="lazy"
+            style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
           />
         </AboutImage>
       </ImageContainer>

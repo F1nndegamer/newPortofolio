@@ -3,7 +3,6 @@ import React from "react";
 import { AiFillGithub, AiFillInstagram, AiFillLinkedin } from "react-icons/ai";
 import { DiCssdeck } from "react-icons/di";
 import { SiItchdotio, SiGoogleplay } from "react-icons/si";
-import Image from "next/image";
 import {
   Container,
   Div1,
@@ -31,7 +30,7 @@ const Header = () => (
           }}
         >
           <Img>
-            <Image src="/Icon.svg" alt="Logo" width={48} height={48} />{" "}
+            <img src="/Icon.svg" alt="Logo" width={48} height={48} />{" "}
           </Img>
           <Span> Awen's portfolio</Span>
         </a>
