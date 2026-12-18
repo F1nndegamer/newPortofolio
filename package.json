@@ -1,0 +1,1 @@
+{"name":"f1nn-me-static","private":true,"scripts":{"vercel-build":"echo static site already built","build":"echo static site already built"}}
