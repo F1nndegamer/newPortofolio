@@ -1,5 +1,4 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import Image from 'next/image';
 
 import { BlogCard, CardInfo, ExternalLinks, GridContainer, HeaderThree, Hr, TitleContent, UtilityList, Img, CurrentProjectBadge, ViewMoreButton, ViewMoreWrapper } from './ProjectsStyles';
 import { Section, SectionTitle } from '../../styles/GlobalComponents';
@@ -91,7 +90,7 @@ const Projects = () => {
             {currentProject && <CurrentProjectBadge>Current Project</CurrentProjectBadge>}
             {image && (
               <Img>
-                <Image src={image} alt={title} layout="fill" objectFit="cover" loading="lazy" />
+                <img src={image} alt={title} loading="lazy" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
               </Img>
             )}
             <TitleContent>
